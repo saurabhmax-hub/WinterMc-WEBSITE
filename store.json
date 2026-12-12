@@ -135,63 +135,71 @@
 
   "ranks": [
     {
-      "name": "VIP",
-      "price": { "INR": 449, "USD": 4.99 },
+      "name": "COSMIC",
+      "price": { "INR": 69, "USD": 0.75 },
       "colour": "gold",
       "tagline": "A perfect first step to support the server.",
       "perks": [
         "Coloured name in chat",
-        "2 extra /home slots",
-        "/fly in the lobby",
-        "VIP role in Discord"
+        "1 extra /home slots",
       ],
       "featured": false,
       "badge": ""
     },
     {
-      "name": "VIP+",
-      "price": { "INR": 749, "USD": 7.99 },
+      "name": "DUCK",
+      "price": { "INR": 119, "USD": 1.29 },
       "colour": "#a855f7",
       "tagline": "More homes, more commands, more fun.",
       "perks": [
-        "Everything in VIP",
-        "5 extra /home slots",
-        "Access to /workbench and /enderchest",
-        "Priority queue when the server is full",
-        "Monthly cosmetic crate"
+        "2 extra /home slots",
+        "Access to /enderchest",
+        "Coloured name in chat",
       ],
       "featured": false,
       "badge": ""
     },
     {
-      "name": "MVP",
-      "price": { "INR": 899, "USD": 9.99 },
+      "name": "MYSTIC",
+      "price": { "INR": 149, "USD": 1.61 },
       "colour": "blue",
       "tagline": "Stand out everywhere you go.",
       "perks": [
-        "Everything in VIP+",
-        "Exclusive MVP chat prefix",
-        "Custom join message",
-        "Extra claim blocks",
-        "MVP role in Discord"
+        "Exclusive MYSTIC chat prefix",
+        "Coloured name in chat",
+        "3 extra /home slots",
       ],
       "featured": true,
       "badge": "Best value"
     },
     {
-      "name": "GOD",
-      "price": { "INR": 1799, "USD": 19.99 },
+      "name": "REGEND",
+      "price": { "INR": 199, "USD": 2.15 },
       "colour": "red",
       "tagline": "The full package for serious players.",
       "perks": [
-        "Everything in MVP",
-        "Unlimited /home slots",
-        "Cosmetic pet and particle trail",
-        "Early access to new features",
-        "Private support channel in Discord"
+        "Everything in MYSTIC",
+        "4 /home slots",
+        "Coloured name in chat",
+        "Access to /enderchest",
       ],
       "featured": false,
-      "badge": "Ultimate"
+      "badge": "OG"
+    },
+    {
+      "name": "WINTER",
+      "price": { "INR": 249, "USD": 2.69 },
+      "colour": "red",
+      "tagline": "The full package for serious players.",
+      "perks": [
+        "Everything in REGEND",
+        "5 /home slots",
+        "Coloured name in chat",
+        "Access to /enderchest",
+        "Winter Role on Dicord"
+      ],
+      "featured": false,
+      "badge": "ULTIMATE"
     }
   ]
 }
