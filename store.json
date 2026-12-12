@@ -49,35 +49,35 @@
       "buttonText": "Buy coins",
       "cards": [
         {
-          "name": "1,000 coins",
-          "amount": "1K",
+          "name": "150 coins",
+          "amount": "150",
           "image": "assets/coin.png",
           "price": { "INR": 69, "USD": 0.75 },
           "colour": "gold",
           "tagline": "A small top-up for everyday shopping.",
-          "perks": ["1,000 in-game coins", "Added to your balance instantly"],
+          "perks": ["150 in-game coins", "Added to your balance instantly"],
           "featured": false,
           "badge": ""
         },
         {
-          "name": "5,000 coins",
-          "amount": "5K",
+          "name": "250 coins",
+          "amount": "250",
           "image": "assets/coin.png",
           "price": { "INR": 119, "USD": 1.29 },
           "colour": "#eab308",
           "tagline": "Most popular pack with bonus coins.",
-          "perks": ["5,000 in-game coins", "+50 bonus coins"],
+          "perks": ["250 in-game coins", "+20 bonus coins"],
           "featured": true,
           "badge": "Popular"
         },
         {
-          "name": "12,000 coins",
-          "amount": "12K",
+          "name": "400 coins",
+          "amount": "400",
           "image": "assets/coin.png",
           "price": { "INR": 199, "USD": 2.15 },
           "colour": "orange",
           "tagline": "Best value for regular players.",
-          "perks": ["12,000 in-game coins", "+100 bonus coins"],
+          "perks": ["400 in-game coins", "+50 bonus coins"],
           "featured": false,
           "badge": "Best value"
         }
