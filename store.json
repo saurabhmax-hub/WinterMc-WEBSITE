@@ -184,22 +184,8 @@
         "Access to /enderchest",
       ],
       "featured": false,
-      "badge": "OG"
-    },
-    {
-      "name": "WINTER",
-      "price": { "INR": 249, "USD": 2.69 },
-      "colour": "red",
-      "tagline": "The full package for serious players.",
-      "perks": [
-        "Everything in REGEND",
-        "5 /home slots",
-        "Coloured name in chat",
-        "Access to /enderchest",
-        "Winter Role on Dicord"
-      ],
-      "featured": false,
       "badge": "ULTIMATE"
-    }
+    },
+    
   ]
 }
